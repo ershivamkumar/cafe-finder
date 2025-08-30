@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Cafe Finder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+</head>
+<body>
+  <header>
+    <h1>Online Cafe Finder</h1>
+    <form id="searchForm">
+      <input type="text" id="locationInput" placeholder="Enter a location (e.g., Mumbai, Patna)" aria-label="Location" />
+      <button type="submit" id="searchButton">Search</button>
+    </form>
+  </header>
+
+  <div id="filters">
+    <button data-type="cafe" class="active">Cafés</button>
+    <button data-type="tea">Tea Shops</button>
+    <button data-type="coffee_shop">Coffee Shops</button>
+    <button data-type="bakery">Bakeries</button>
+  </div>
+
+  <main>
+    <div id="map"></div>
+    <aside id="sidebar">
+      <h2>Results</h2>
+      <ul id="resultsList"></ul>
+      <button id="moreResults">Expand radius & search more</button>
+    </aside>
+  </main>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
